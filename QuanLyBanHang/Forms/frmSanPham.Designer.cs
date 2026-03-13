@@ -107,7 +107,7 @@
             groupBox1.Dock = DockStyle.Top;
             groupBox1.Location = new Point(0, 0);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(1131, 276);
+            groupBox1.Size = new Size(1131, 333);
             groupBox1.TabIndex = 4;
             groupBox1.TabStop = false;
             groupBox1.Text = "Thông tin sản phẩm";
@@ -276,9 +276,9 @@
             // 
             // btnXuat
             // 
-            btnXuat.Location = new Point(884, 225);
+            btnXuat.Location = new Point(484, 274);
             btnXuat.Name = "btnXuat";
-            btnXuat.Size = new Size(94, 29);
+            btnXuat.Size = new Size(194, 29);
             btnXuat.TabIndex = 0;
             btnXuat.Text = "Xuất...";
             btnXuat.UseVisualStyleBackColor = true;
@@ -286,9 +286,9 @@
             // 
             // btnNhap
             // 
-            btnNhap.Location = new Point(784, 225);
+            btnNhap.Location = new Point(284, 274);
             btnNhap.Name = "btnNhap";
-            btnNhap.Size = new Size(94, 29);
+            btnNhap.Size = new Size(188, 29);
             btnNhap.TabIndex = 0;
             btnNhap.Text = "Nhập...";
             btnNhap.UseVisualStyleBackColor = true;
@@ -316,9 +316,9 @@
             // 
             // btnTimKiem
             // 
-            btnTimKiem.Location = new Point(684, 225);
+            btnTimKiem.Location = new Point(84, 274);
             btnTimKiem.Name = "btnTimKiem";
-            btnTimKiem.Size = new Size(94, 29);
+            btnTimKiem.Size = new Size(194, 29);
             btnTimKiem.TabIndex = 0;
             btnTimKiem.Text = "Tìm kiếm...";
             btnTimKiem.TextAlign = ContentAlignment.TopLeft;
@@ -368,9 +368,9 @@
             // 
             groupBox2.Controls.Add(dataGridView);
             groupBox2.Dock = DockStyle.Fill;
-            groupBox2.Location = new Point(0, 276);
+            groupBox2.Location = new Point(0, 333);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(1131, 197);
+            groupBox2.Size = new Size(1131, 140);
             groupBox2.TabIndex = 5;
             groupBox2.TabStop = false;
             groupBox2.Text = "Danh sách sản phẩm";
@@ -387,7 +387,7 @@
             dataGridView.MultiSelect = false;
             dataGridView.Name = "dataGridView";
             dataGridView.RowHeadersWidth = 51;
-            dataGridView.Size = new Size(1125, 171);
+            dataGridView.Size = new Size(1125, 114);
             dataGridView.TabIndex = 0;
             dataGridView.CellContentClick += dataGridView_CellContentClick;
             dataGridView.CellFormatting += dataGridView_CellFormatting;
