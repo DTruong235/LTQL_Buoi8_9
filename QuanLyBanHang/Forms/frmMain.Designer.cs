@@ -49,22 +49,26 @@
             mnuThongKeDoanhThu = new ToolStripMenuItem();
             mnuTroGiup = new ToolStripMenuItem();
             mnuHuongDanSuDung = new ToolStripMenuItem();
-            mnuThongTinPhanMem = new ToolStripMenuItem();
+            mnuThongTin = new ToolStripMenuItem();
             statusStrip1 = new StatusStrip();
             lblTrangThai = new ToolStripStatusLabel();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             toolStripStatusLabel2 = new ToolStripStatusLabel();
             lblLienKet = new ToolStripStatusLabel();
+            helpProvider1 = new HelpProvider();
+            helpProvider2 = new HelpProvider();
             menuStrip1.SuspendLayout();
             statusStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
             // 
+            helpProvider1.SetHelpKeyword(menuStrip1, "F1");
             menuStrip1.ImageScalingSize = new Size(20, 20);
             menuStrip1.Items.AddRange(new ToolStripItem[] { mnuHeThong, mnuQuanLy, mnuBaoCaoThongKe, mnuTroGiup });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
+            helpProvider1.SetShowHelp(menuStrip1, true);
             menuStrip1.Size = new Size(800, 28);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
@@ -80,34 +84,34 @@
             // 
             mnuDangNhap.AccessibleDescription = "mnuDangNhap";
             mnuDangNhap.Name = "mnuDangNhap";
-            mnuDangNhap.Size = new Size(224, 26);
+            mnuDangNhap.Size = new Size(183, 26);
             mnuDangNhap.Text = "Đăng nhập";
             mnuDangNhap.Click += mnuDangNhap_Click;
             // 
             // mnuDangXuat
             // 
             mnuDangXuat.Name = "mnuDangXuat";
-            mnuDangXuat.Size = new Size(224, 26);
+            mnuDangXuat.Size = new Size(183, 26);
             mnuDangXuat.Text = "Đăng xuất";
             mnuDangXuat.Click += mnuDangXuat_Click;
             // 
             // mnuDoiMatKhau
             // 
             mnuDoiMatKhau.Name = "mnuDoiMatKhau";
-            mnuDoiMatKhau.Size = new Size(224, 26);
+            mnuDoiMatKhau.Size = new Size(183, 26);
             mnuDoiMatKhau.Text = "Đổi mật khẩu";
             // 
             // toolStripSeparator1
             // 
             toolStripSeparator1.Name = "toolStripSeparator1";
-            toolStripSeparator1.Size = new Size(221, 6);
+            toolStripSeparator1.Size = new Size(180, 6);
             toolStripSeparator1.Click += toolStripSeparator1_Click;
             // 
             // mnuThoat
             // 
             mnuThoat.Name = "mnuThoat";
             mnuThoat.ShortcutKeys = Keys.Alt | Keys.F4;
-            mnuThoat.Size = new Size(224, 26);
+            mnuThoat.Size = new Size(183, 26);
             mnuThoat.Text = "Thoát";
             mnuThoat.Click += mnuThoat_Click;
             // 
@@ -121,52 +125,52 @@
             // mnuLoaiSanPham
             // 
             mnuLoaiSanPham.Name = "mnuLoaiSanPham";
-            mnuLoaiSanPham.Size = new Size(224, 26);
+            mnuLoaiSanPham.Size = new Size(216, 26);
             mnuLoaiSanPham.Text = "Loại sản phẩm";
             mnuLoaiSanPham.Click += mnuLoaiSanPham_Click;
             // 
             // mnuHangSanXuat
             // 
             mnuHangSanXuat.Name = "mnuHangSanXuat";
-            mnuHangSanXuat.Size = new Size(224, 26);
+            mnuHangSanXuat.Size = new Size(216, 26);
             mnuHangSanXuat.Text = "Hãng sản xuất";
             mnuHangSanXuat.Click += mnuHangSanXuat_Click;
             // 
             // mnuSanPham
             // 
             mnuSanPham.Name = "mnuSanPham";
-            mnuSanPham.Size = new Size(224, 26);
+            mnuSanPham.Size = new Size(216, 26);
             mnuSanPham.Text = "Sản phẩm";
             mnuSanPham.Click += mnuSanPhams_Click;
             // 
             // toolStripSeparator2
             // 
             toolStripSeparator2.Name = "toolStripSeparator2";
-            toolStripSeparator2.Size = new Size(221, 6);
+            toolStripSeparator2.Size = new Size(213, 6);
             // 
             // mnuKhachHang
             // 
             mnuKhachHang.Name = "mnuKhachHang";
-            mnuKhachHang.Size = new Size(224, 26);
+            mnuKhachHang.Size = new Size(216, 26);
             mnuKhachHang.Text = "Khách hàng";
             mnuKhachHang.Click += mnuKhachHang_Click;
             // 
             // mnuNhanVien
             // 
             mnuNhanVien.Name = "mnuNhanVien";
-            mnuNhanVien.Size = new Size(224, 26);
+            mnuNhanVien.Size = new Size(216, 26);
             mnuNhanVien.Text = "Nhân viên";
             mnuNhanVien.Click += mnuNhanVien_Click;
             // 
             // toolStripSeparator3
             // 
             toolStripSeparator3.Name = "toolStripSeparator3";
-            toolStripSeparator3.Size = new Size(221, 6);
+            toolStripSeparator3.Size = new Size(213, 6);
             // 
             // mnuHoaDon
             // 
             mnuHoaDon.Name = "mnuHoaDon";
-            mnuHoaDon.Size = new Size(224, 26);
+            mnuHoaDon.Size = new Size(216, 26);
             mnuHoaDon.Text = "Hóa đơn bán hàng";
             mnuHoaDon.Click += mnuHoaDon_Click;
             // 
@@ -193,7 +197,7 @@
             // 
             // mnuTroGiup
             // 
-            mnuTroGiup.DropDownItems.AddRange(new ToolStripItem[] { mnuHuongDanSuDung, mnuThongTinPhanMem });
+            mnuTroGiup.DropDownItems.AddRange(new ToolStripItem[] { mnuHuongDanSuDung, mnuThongTin });
             mnuTroGiup.Name = "mnuTroGiup";
             mnuTroGiup.Size = new Size(78, 24);
             mnuTroGiup.Text = "Trợ giúp";
@@ -203,12 +207,13 @@
             mnuHuongDanSuDung.Name = "mnuHuongDanSuDung";
             mnuHuongDanSuDung.Size = new Size(230, 26);
             mnuHuongDanSuDung.Text = "Hướng dẫn sử dụng";
+            mnuHuongDanSuDung.Click += mnuHuongDanSuDung_Click;
             // 
-            // mnuThongTinPhanMem
+            // mnuThongTin
             // 
-            mnuThongTinPhanMem.Name = "mnuThongTinPhanMem";
-            mnuThongTinPhanMem.Size = new Size(230, 26);
-            mnuThongTinPhanMem.Text = "Thông tin phần mềm";
+            mnuThongTin.Name = "mnuThongTin";
+            mnuThongTin.Size = new Size(230, 26);
+            mnuThongTin.Text = "Thông tin phần mềm";
             // 
             // statusStrip1
             // 
@@ -245,6 +250,10 @@
             lblLienKet.Text = "© 2024 FIT";
             lblLienKet.Click += lblLienKet_Click;
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "D:\\Study\\Lập Trình Quản Lý\\Thục hành\\Hướng dẫn bài tập thực hành\\BoSung\\nhanvien.html";
+            // 
             // frmMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -252,9 +261,13 @@
             ClientSize = new Size(800, 348);
             Controls.Add(statusStrip1);
             Controls.Add(menuStrip1);
+            HelpButton = true;
+            helpProvider1.SetHelpKeyword(this, "F11");
+            helpProvider1.SetHelpString(this, "");
             IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
             Name = "frmMain";
+            helpProvider1.SetShowHelp(this, true);
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Quản lý bán hàng";
             WindowState = FormWindowState.Maximized;
@@ -286,9 +299,6 @@
         private ToolStripMenuItem mnuBaoCaoThongKe;
         private ToolStripMenuItem mnuThongKeSanPham;
         private ToolStripMenuItem mnuThongKeDoanhThu;
-        private ToolStripMenuItem mnuTroGiup;
-        private ToolStripMenuItem mnuHuongDanSuDung;
-        private ToolStripMenuItem mnuThongTinPhanMem;
         private ToolStripStatusLabel lblTrangThai;
         private ToolStripStatusLabel toolStripStatusLabel1;
         private ToolStripStatusLabel toolStripStatusLabel2;
@@ -296,6 +306,10 @@
         private ToolStripSeparator toolStripSeparator1;
         private ToolStripSeparator toolStripSeparator2;
         private ToolStripSeparator toolStripSeparator3;
-
+        private HelpProvider helpProvider1;
+        private ToolStripMenuItem mnuTroGiup;
+        private ToolStripMenuItem mnuHuongDanSuDung;
+        private ToolStripMenuItem mnuThongTin;
+        private HelpProvider helpProvider2;
     }
 }

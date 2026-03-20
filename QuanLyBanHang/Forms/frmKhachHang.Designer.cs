@@ -50,6 +50,7 @@
             HoVaTen = new DataGridViewTextBoxColumn();
             DienThoai = new DataGridViewTextBoxColumn();
             DiaChi = new DataGridViewTextBoxColumn();
+            helpProvider1 = new HelpProvider();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
@@ -96,8 +97,10 @@
             // 
             // txtHoVaTen
             // 
+            helpProvider1.SetHelpString(txtHoVaTen, "Hãy nhập tên");
             txtHoVaTen.Location = new Point(126, 46);
             txtHoVaTen.Name = "txtHoVaTen";
+            helpProvider1.SetShowHelp(txtHoVaTen, true);
             txtHoVaTen.Size = new Size(185, 27);
             txtHoVaTen.TabIndex = 2;
             // 
@@ -273,6 +276,10 @@
             DiaChi.MinimumWidth = 6;
             DiaChi.Name = "DiaChi";
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "D:\\Study\\Lập Trình Quản Lý\\Thục hành\\Hướng dẫn bài tập thực hành\\BoSung\\nhanvien.html";
+            // 
             // frmKhachHang
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -280,7 +287,10 @@
             ClientSize = new Size(1021, 450);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
+            HelpButton = true;
+            helpProvider1.SetHelpKeyword(this, "F1");
             Name = "frmKhachHang";
+            helpProvider1.SetShowHelp(this, true);
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Khách hàng";
             Load += frmKhachHang_Load;
@@ -315,5 +325,6 @@
         private DataGridViewTextBoxColumn HoVaTen;
         private DataGridViewTextBoxColumn DienThoai;
         private DataGridViewTextBoxColumn DiaChi;
+        private HelpProvider helpProvider1;
     }
 }

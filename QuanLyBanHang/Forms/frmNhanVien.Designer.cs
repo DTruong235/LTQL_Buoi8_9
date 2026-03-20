@@ -58,6 +58,7 @@
             DiaChi = new DataGridViewTextBoxColumn();
             TenDangNhap = new DataGridViewTextBoxColumn();
             QuyenHan = new DataGridViewTextBoxColumn();
+            helpProvider1 = new HelpProvider();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
@@ -349,6 +350,10 @@
             QuyenHan.MinimumWidth = 6;
             QuyenHan.Name = "QuyenHan";
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "D:\\Study\\Lập Trình Quản Lý\\Thục hành\\Hướng dẫn bài tập thực hành\\BoSung\\nhanvien.html";
+            // 
             // frmNhanVien
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -356,7 +361,10 @@
             ClientSize = new Size(1003, 547);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
+            HelpButton = true;
+            helpProvider1.SetHelpKeyword(this, "F1");
             Name = "frmNhanVien";
+            helpProvider1.SetShowHelp(this, true);
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Nhân Viên";
             Load += frmNhanVien_Load;
@@ -399,5 +407,6 @@
         private DataGridViewTextBoxColumn DiaChi;
         private DataGridViewTextBoxColumn TenDangNhap;
         private DataGridViewTextBoxColumn QuyenHan;
+        private HelpProvider helpProvider1;
     }
 }

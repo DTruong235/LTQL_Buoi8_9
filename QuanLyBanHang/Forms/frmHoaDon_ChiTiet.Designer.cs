@@ -59,6 +59,7 @@
             label6 = new Label();
             numDonGiaBan = new NumericUpDown();
             btnXoa = new Button();
+            helpProvider1 = new HelpProvider();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             panel3.SuspendLayout();
@@ -353,6 +354,10 @@
             btnXoa.Text = "Xóa";
             btnXoa.UseVisualStyleBackColor = true;
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "D:\\Study\\Lập Trình Quản Lý\\Thục hành\\Hướng dẫn bài tập thực hành\\BoSung\\nhanvien.html";
+            // 
             // frmHoaDon_ChiTiet
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -360,7 +365,10 @@
             ClientSize = new Size(793, 557);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
+            HelpButton = true;
+            helpProvider1.SetHelpKeyword(this, "F1");
             Name = "frmHoaDon_ChiTiet";
+            helpProvider1.SetShowHelp(this, true);
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Hóa đơn chi tiết";
             Load += frmHoaDon_ChiTiet_Load;
@@ -407,5 +415,6 @@
         private DataGridViewTextBoxColumn SoLuongBan;
         private DataGridViewTextBoxColumn ThanhTien;
         private Panel panel3;
+        private HelpProvider helpProvider1;
     }
 }

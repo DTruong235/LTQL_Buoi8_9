@@ -275,5 +275,11 @@ namespace QuanLyBanHang.Forms
             else
                 thongKeDoanhThu.Activate();
         }
+
+        private void mnuHuongDanSuDung_Click(object sender, EventArgs e)
+        {
+
+
+        }
     }
 }

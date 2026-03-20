@@ -43,6 +43,7 @@
             ID = new DataGridViewTextBoxColumn();
             TenLoai = new DataGridViewTextBoxColumn();
             groupBox2 = new GroupBox();
+            helpProvider1 = new HelpProvider();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
             groupBox2.SuspendLayout();
@@ -220,6 +221,10 @@
             groupBox2.TabStop = false;
             groupBox2.Text = "Danh sách loại sản phẩm";
             // 
+            // helpProvider1
+            // 
+            helpProvider1.HelpNamespace = "D:\\Study\\Lập Trình Quản Lý\\Thục hành\\Hướng dẫn bài tập thực hành\\BoSung\\nhanvien.html";
+            // 
             // frmLoaiSanPham
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -227,8 +232,11 @@
             ClientSize = new Size(782, 600);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
+            HelpButton = true;
+            helpProvider1.SetHelpKeyword(this, "F1");
             Margin = new Padding(3, 4, 3, 4);
             Name = "frmLoaiSanPham";
+            helpProvider1.SetShowHelp(this, true);
             Text = "LoaiSanPham";
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
@@ -254,5 +262,6 @@
         private DataGridViewTextBoxColumn TenLoai;
         private Button btnXuat;
         private Button btnNhap;
+        private HelpProvider helpProvider1;
     }
 }
